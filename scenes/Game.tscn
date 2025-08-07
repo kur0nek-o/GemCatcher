@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpl0i1xhj6auy"]
+
+[ext_resource type="Texture2D" uid="uid://dqqy5f67ka1xq" path="res://assets/GameBg.png" id="1_ibkli"]
+
+[node name="Game" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(573, 320)
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("1_ibkli")
