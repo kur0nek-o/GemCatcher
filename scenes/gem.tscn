@@ -10,9 +10,10 @@ size = Vector2(33.9411, 33.9411)
 script = ExtResource("1_mpwtx")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 24)
 texture = ExtResource("1_5cxma")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-4.76837e-07, 0)
+position = Vector2(-4.76837e-07, 24)
 rotation = 0.785398
 shape = SubResource("RectangleShape2D_5cxma")
