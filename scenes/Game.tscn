@@ -1,10 +1,11 @@
 [gd_scene load_steps=4 format=3 uid="uid://cpl0i1xhj6auy"]
 
+[ext_resource type="Script" uid="uid://cihdthgeig2eq" path="res://scripts/game.gd" id="1_78awf"]
 [ext_resource type="Texture2D" uid="uid://dqqy5f67ka1xq" path="res://assets/GameBg.png" id="1_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://3ua6cw1vaoy1" path="res://scenes/paddle.tscn" id="2_lbhrr"]
-[ext_resource type="PackedScene" uid="uid://lyufn2mhdnr2" path="res://scenes/gem.tscn" id="3_iywne"]
 
 [node name="Game" type="Node2D"]
+script = ExtResource("1_78awf")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(573, 320)
@@ -14,5 +15,8 @@ texture = ExtResource("1_lnu2h")
 [node name="Paddle" parent="." instance=ExtResource("2_lbhrr")]
 position = Vector2(559, 597)
 
-[node name="Gem" parent="." instance=ExtResource("3_iywne")]
-position = Vector2(571, 107)
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
